@@ -1,0 +1,6 @@
+homepage: "https://github.com/gtm-templates-knowit-experience/"
+documentation: "https://github.com/gtm-templates-knowit-experience/sgtm-firestore-conditional-lookup"
+versions:
+  # Latest version
+  - sha: f7faa84c295f2b439afe121ecccf69e82c2c5699
+    changeNotes: Inital release.
